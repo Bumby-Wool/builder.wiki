@@ -6,7 +6,7 @@
 > If you would like to test the item locally before pushing it into GitHub please see the [README_DEVELOPER.md](https://github.com/Bumby-Wool/builder/blob/main/README_DEVELOPER.md) page for more information on running the project on your laptop
 
 ### Steps
-1. Define the item, see the [Item Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items:-Object-Property-Definitions) page for more detail
+1. Define the item, see the [Item Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Object-Property-Definitions) page for more detail
 2. Place the item definition object you created into the array at `/services/itemDataService.js`
 3. Add a new `itemname`-svg.html file to the folder /components/item/item-templates
 4. Open the SVG image file in a text editor and copy the svg element and everything inside of it `<svg>....</svg>`
