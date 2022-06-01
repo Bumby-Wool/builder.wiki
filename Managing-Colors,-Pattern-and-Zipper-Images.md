@@ -1,4 +1,4 @@
-## Adding a Pattern (Wool Colors, Zippers, Tie Dyes, & Other Image Based Fills)
+## Adding a Pattern (Wool Colors, Zippers, Tie Dyes)
 This process is similar to adding a color but more complex. If you are not familar with adding and removing colors please read that documentation first.
 
 ### Adding a pattern image with hosted image
