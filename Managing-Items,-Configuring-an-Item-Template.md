@@ -24,23 +24,77 @@ The red element in the above screenshot shows that the path element highlighted 
 
 ![image](https://user-images.githubusercontent.com/2077589/171688037-258ebf49-b8f3-418e-bb94-6f65ac7dc719.png)
 
-4. Now that you know what part of the item this path fills you need to tie it a particular option from the item definition you made in the earlier step
-5. Replace `style="fill:red"` with the code below
-```
-ng-style="$ctrl.selectedOptions.colorOption1.patternId"
-```
-In the example code above it configures the `<path>` to be filled with the color selected for the first option in the options array. To tie the fill of this `<path>` to a different option simply change the number at the end of `colorOption1` to the number of the option in the list.
+4. Now we need to connect the element with a color option from the item definition you started in the earlier step. To do this go back to the `itemDataService.js` file and add a Variant Object to the Item if one does not already exist for the element you are configuring. If a variant for this element already exists then use that variant for step 5.
 
-For example, using the **Example Item** above to tie a `<path>` to the "Collar" option use `colorOption2`
+**Variant Object**
 ```
-<path id="collar" ng-style="$ctrl.selectedOptions.colorOption2.patternId">....</path>
+{
+    label: "Variant Name",
+    options: [],
+    extras: []
+}
 ```
-and for the "Sleeves" option you would use `colorOption3` because it is the third option in the options array. The sleeves elements may look like this
+See more variant object details at [Variant Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions#variant-object-properties)
+
+**Example**
+
+Since the `testpants` item does not have a variant yet add a new one. We'll give the variant the label of "Hemmed" since that is one of the variants we want for our `testpants` item.
 ```
-<path id="leftSleeve" ng-style="$ctrl.selectedOptions.colorOption3.patternId">....</path>
-<path id="rightSleeve" ng-style="$ctrl.selectedOptions.colorOption3.patternId">....</path>
+angular.module('bumbyApp')
+    .factory('itemData', function () {
+        return [
+            {
+                title: "Test Pants",
+                link: "/items/testpants",
+                image: "resources/Baby-Standard-Pants-Mild-Tapered-Hemmed-Main.png",
+                variants: [
+                    {
+                        label: "Hemmed",
+                        options: [],
+                        extras: []
+                    },
+                ]
+            },
+            {
+                title: "Diaper Cover",
 ```
-> Tying both left and right sleeves to the same option will control the color of both sleeves from the same color selector
+
+5. Next we add an Option object to the variant. To learn more about the difference between adding this object to the options vs. extras see [Variant Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions#variant-object-properties).
+
+**Option Object**
+```
+{ label: "My Option", elements: ["MY-ELEMENT-ID"] }
+```
+
+**Example**
+
+We will now add the waistband option to the Hemmed variant we created. We'll make the option label to be "Waist" which will be displayed on the item page. In the elements array we'll place `"waistband"` because that is the element ID from the SVG which we want this option to control.
+```
+angular.module('bumbyApp')
+    .factory('itemData', function () {
+        return [
+            {
+                title: "Test Pants",
+                link: "/items/testpants",
+                image: "resources/Baby-Standard-Pants-Mild-Tapered-Hemmed-Main.png",
+                variants: [
+                    {
+                        label: "Hemmed",
+                        options: [
+                            { label: "Waist", elements: ["waistband"] }
+                        ],
+                        extras: []
+                    },
+                ]
+            },
+            {
+                title: "Diaper Cover",
+```
+Now if we save the file and refresh the page we will see that the Waist option is on the right side and controls the color of the waistband SVG element
+
+![image](https://user-images.githubusercontent.com/2077589/171696425-e01949b3-7d83-4493-9691-728a5e4dcb65.png)
+
+Continue repeating these steps until you have configured all of the elements in the SVG into the Item Object Definition.
 
 ## Additional Options (Extras) to the SVG
 Adding the extra options is similar to the process of adding a normal color option.
