@@ -12,7 +12,9 @@ The Item Template file is an HTML file where the SVG image content is placed and
 3. Paste the copied SVG content into the `itemname`-svg.html file you created
 
 Now you will be able to view the SVG displayed at the item URL https://bumby-wool.github.io/builder/#!/items/testpants
+
 ![image](https://user-images.githubusercontent.com/2077589/171683747-4898e089-6c26-48e4-b198-91df6f8d9842.png)
+
 The SVG content shows up but doesn't have any color and there are no options. Adding color options takes place in the next step.
 
 **Next Step:** [Configuring an Item Template](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Configuring-an-Item-Template)
