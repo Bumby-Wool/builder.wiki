@@ -1,9 +1,8 @@
 **Previous Step:** [Creating an Item Template](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Creating-an-Item-Template)
 
 ## Configuring an Item Template
-Follow the `Adding Color Options to the SVG` and `Additional Options (Extras) to the SVG` sections below to integrate the item options with the SVGs elements
 
-## Adding Color Options to the SVG
+### 1. Identify the SVG Element
 1. Find the `<path>` elements within the SVG
 2. Add `style="fill:red"` to the path element to help identify it
 > Sometimes there are paths that do not show up when you fill them with red. These paths can just be ignored
@@ -24,7 +23,11 @@ The red element in the above screenshot shows that the path element highlighted 
 
 ![image](https://user-images.githubusercontent.com/2077589/171688037-258ebf49-b8f3-418e-bb94-6f65ac7dc719.png)
 
-4. Now we need to connect the element with a color option from the item definition you started in the earlier step. To do this go back to the `itemDataService.js` file and add a Variant Object to the Item if one does not already exist for the element you are configuring. If a variant for this element already exists then use that variant for step 5.
+### 2. Connect SVG Element to Item Definition
+Now we need to connect the element with a color option from the item definition you started in the earlier step. To do this go back to the `itemDataService.js` file.
+
+#### Create or select a Variant Object
+Add a Variant Object to the Item if one does not already exist for the element you are configuring. If a variant for this element already exists then use that variant for the next step.
 
 **Variant Object**
 ```
@@ -59,7 +62,8 @@ angular.module('bumbyApp')
                 title: "Diaper Cover",
 ```
 
-5. Next we add an Option object to the variant. To learn more about the difference between adding this object to the options vs. extras see [Variant Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions#variant-object-properties).
+#### Add the Option Object
+Next we add an Option object to the variant. To learn more about the difference between adding this object to the options vs. extras see [Variant Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions#variant-object-properties).
 
 **Option Object**
 ```
@@ -94,7 +98,7 @@ Now if we save the file and refresh the page we will see that the Waist option i
 
 ![image](https://user-images.githubusercontent.com/2077589/171696425-e01949b3-7d83-4493-9691-728a5e4dcb65.png)
 
-Continue repeating these steps until you have configured all of the elements in the SVG into the Item Object Definition.
+Continue repeating these steps on this page until you have configured all of the elements in the SVG into the Item Object Definition.
 
 ## Additional Options (Extras) to the SVG
 Adding the extra options is similar to the process of adding a normal color option.
