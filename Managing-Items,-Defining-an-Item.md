@@ -22,7 +22,7 @@ Next the `link` needs to follow the format /items/`itemname`. The `itemname` we 
 > We will define the variants in a later step
 
 ## 2. Adding the New Item
-Place the item definition object you created into the array at [/services/itemDataService.js](https://github.com/Bumby-Wool/builder/blob/main/services/itemDataService.js)
+Place the item definition object you created into the array at `/services/itemDataService.js`
 
 **Example**
 ```
