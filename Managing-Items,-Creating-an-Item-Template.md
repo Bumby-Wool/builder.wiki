@@ -11,7 +11,7 @@ The Item Template file is an HTML file where the SVG image content is placed and
 2. Open the SVG image file in a text editor and copy the svg element and everything inside of it `<svg>....</svg>`
 3. Paste the copied SVG content into the `itemname`-svg.html file you created
 
-Now you will be able to view the SVG displayed at the item URL https://bumby-wool.github.io/builder/#!/items/testpants
+Now you will be able to view the SVG displayed at the item URL http://[localhost:3000/builder/#!/items/testpants](http://localhost:3000/builder/#!/items/testpants)
 
 ![image](https://user-images.githubusercontent.com/2077589/171683747-4898e089-6c26-48e4-b198-91df6f8d9842.png)
 
