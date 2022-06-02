@@ -38,7 +38,7 @@ Add a Variant Object to the Item if one does not already exist for the element y
     extras: []
 }
 ```
-See more variant object details at [Variant Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions#variant-object-properties)
+Learn more about [Variant Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions#variant-object-properties)
 
 **Example**
 
@@ -70,6 +70,7 @@ Next we add an Option object to the variant. To learn more about the difference 
 ```
 { label: "My Option", elements: ["MY-ELEMENT-ID"] }
 ```
+Learn more about [Option Object Properties](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions#option-object-properties)
 
 **Example**
 
