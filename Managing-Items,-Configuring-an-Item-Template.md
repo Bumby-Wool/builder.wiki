@@ -3,8 +3,8 @@
 ## Configuring an Item Template
 
 ### 1. Identify the SVG Element
-1. Find the `<path>` elements within the SVG
-2. Add `style="fill:red"` to the path element to help identify it
+Find a `<path>` element within the SVG which you have not yet configured
+Then add `style="fill:red"` to the path element to help identify it
 > Sometimes there are paths that do not show up when you fill them with red. These paths can just be ignored
 
 **Example**
@@ -15,7 +15,8 @@ For the `testpants` item after adding the red styling to the first path we can s
 
 ![screenshot](https://user-images.githubusercontent.com/2077589/171684927-f8e387ee-5346-48e8-90ed-ae8d978feef3.png)
 
-3. Now that you know what part of the item that path element is replace the `style="fill:red"` with `ng-style="$ctrl.getSelectedOptionStyle('<MY-ELEMENT-ID>')"` where **<MY-ELEMENT-ID>** is a unique id for this element. The id should not use spaces/special characters and should be unique, not repeat within the same SVG.
+### 2. Give the SVG Element an ID
+Now that you know what part of the item that path element is replace the `style="fill:red"` with `ng-style="$ctrl.getSelectedOptionStyle('<MY-ELEMENT-ID>')"` where **<MY-ELEMENT-ID>** is a unique id for this element. The id should not use spaces/special characters and should be unique, not repeat within the same SVG.
 
 **Example**
 
@@ -23,7 +24,7 @@ The red element in the above screenshot shows that the path element highlighted 
 
 ![image](https://user-images.githubusercontent.com/2077589/171688037-258ebf49-b8f3-418e-bb94-6f65ac7dc719.png)
 
-### 2. Connect SVG Element to Item Definition
+### 3. Connect SVG Element to Item Definition
 Now we need to connect the element with a color option from the item definition you started in the earlier step. To do this go back to the `itemDataService.js` file.
 
 #### Create or select a Variant Object
