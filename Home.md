@@ -9,6 +9,11 @@ You will find this documentation easier to understand if you have some foundatio
 
 ## Where to Start
 Here are good starting points to begin reading the Wiki
+#### Tutorials
 * [Managing Colors, Hex Codes](https://github.com/Bumby-Wool/builder/wiki/Managing-Colors,-Hex-Codes)
 * [Managing Colors, Pattern and Zipper Images](https://github.com/Bumby-Wool/builder/wiki/Managing-Colors,-Pattern-and-Zipper-Images)
 * [Managing Items, Adding New Items](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Adding-New-Items)
+
+#### Documentation
+* [Managing Colors, Pattern Property Definition](https://github.com/Bumby-Wool/builder/wiki/Managing-Colors,-Pattern-Property-Definition)
+* [Managing Items, Item Property Definitions](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Item-Property-Definitions)
