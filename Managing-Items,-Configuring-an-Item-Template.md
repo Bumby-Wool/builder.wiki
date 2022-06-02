@@ -1,6 +1,7 @@
 **Previous Step:** [Creating an Item Template](https://github.com/Bumby-Wool/builder/wiki/Managing-Items,-Creating-an-Item-Template)
 
 ## Configuring an Item Template
+> Across these sections I use the `<path>` element but these same instructions can be applied to `<polygon>`, `rect`, and other SVG elements
 
 ### 1. Identify the SVG Element
 Find a `<path>` element within the SVG which you have not yet configured
