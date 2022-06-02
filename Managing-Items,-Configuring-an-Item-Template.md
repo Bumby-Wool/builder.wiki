@@ -7,11 +7,22 @@ Follow the `Adding Color Options to the SVG` and `Additional Options (Extras) to
 1. Find the `<path>` elements within the SVG
 2. Add `style="fill:red"` to the path element to help identify it
 > Sometimes there are paths that do not show up when you fill them with red. These paths can just be ignored
-3. Once you know what part of the item that path is for then give it an id to note what 
-> These ids should be unique and not repeat within the same SVG
-```
-<path id="bottomCuff" style="fill:red" ....</path>
-```
+
+**Example**
+
+For the `testpants` item after adding the red styling to the first path we can save the `testpants-svg.html` file and refresh the page to see what SVG element is highlighted in red.
+
+![code](https://user-images.githubusercontent.com/2077589/171685433-a53957f8-781b-41a6-932a-5e0510bc54a2.png)
+
+![screenshot](https://user-images.githubusercontent.com/2077589/171684927-f8e387ee-5346-48e8-90ed-ae8d978feef3.png)
+
+3. Now that you know what part of the item that path element is replace the `style="fill:red"` with `ng-style="$ctrl.getSelectedOptionStyle('<MY-ELEMENT-ID>')"` where **<MY-ELEMENT-ID>** is a unique id for this element. The id should not use spaces/special characters and should be unique, not repeat within the same SVG.
+
+**Example**
+
+The red element in the above screenshot shows that the path element highlighted is the waistband of the `testpants` item so I'll replace `style="fill:red"` with `ng-style="$ctrl.getSelectedOptionStyle('waistband')"`.
+
+![image](https://user-images.githubusercontent.com/2077589/171688037-258ebf49-b8f3-418e-bb94-6f65ac7dc719.png)
 
 4. Now that you know what part of the item this path fills you need to tie it a particular option from the item definition you made in the earlier step
 5. Replace `style="fill:red"` with the code below
